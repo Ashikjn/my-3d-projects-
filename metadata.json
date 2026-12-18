@@ -1,0 +1,6 @@
+{
+  "name": "Waste Cycle: 3D Flat Vector Short",
+  "description": "Fast-paced 9:16 3D flat-vector animated Bangla explainer following the urban waste-to-energy-to-plate cycle across 14 synchronized shots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

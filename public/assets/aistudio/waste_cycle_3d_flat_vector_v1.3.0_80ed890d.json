@@ -1,0 +1,896 @@
+{
+  "project": "waste_cycle_3d_flat_vector",
+  "version": "1.3.0",
+  "syncMode": "hybrid_srt_or_normalized",
+  "audioDurationSec": 112.8,
+  "renderDefaults": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "toneMapping": "NoToneMapping",
+    "colorSpace": "SRGBColorSpace"
+  },
+  "modelOverrides": {
+    "rickshaw": "models/rickshaw.ts",
+    "biogas_generator": "models/generator.ts",
+    "char_a": "models/character_a.ts"
+  },
+  "shots": [
+    {
+      "id": "shot_1a",
+      "scene": 1,
+      "label": "Old Dhaka Window Drop",
+      "timing": {
+        "startSec": 0.0,
+        "endSec": 6.6,
+        "startNorm": 0.0,
+        "endNorm": 0.0585,
+        "srtIndices": [
+          1,
+          2
+        ],
+        "srtKeywords": [
+          "জানলা",
+          "কাম সেরে",
+          "ড্রেনেজ"
+        ]
+      },
+      "voiceover": "আপনি যদি জানলা দিয়ে সোজা রাস্তায় কাম সেরে ফেলেন, তাইলে অভিনন্দন—আপনার নিজস্ব ড্রেনেজ সিস্টেম রেডি!",
+      "camera": {
+        "type": "low_angle_medium",
+        "motion": "subtle_push_in",
+        "fov": 38,
+        "startPos": [
+          0,
+          1.8,
+          7.5
+        ],
+        "endPos": [
+          0,
+          2.1,
+          6.6
+        ],
+        "lookAt": [
+          0,
+          3.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "old_dhaka_alley",
+        "colors": [
+          "#D98A6C",
+          "#8FA3AD",
+          "#E5C494"
+        ],
+        "props": [
+          "brick_building",
+          "wooden_shutters",
+          "cartoon_poop_drop"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "resident",
+          "anchor": "window_2nd_floor",
+          "animation": "lean_window_casual",
+          "expression": "smug_smile"
+        }
+      ]
+    },
+    {
+      "id": "shot_1b",
+      "scene": 1,
+      "label": "Neighborhood Sludge Flood",
+      "timing": {
+        "startSec": 6.6,
+        "endSec": 13.6,
+        "startNorm": 0.0585,
+        "endNorm": 0.1206,
+        "srtIndices": [
+          3,
+          4
+        ],
+        "srtKeywords": [
+          "পাড়ার",
+          "মহল্লায়",
+          "অন্য কিছুর বন্যা"
+        ]
+      },
+      "voiceover": "কিন্তু পাড়ার সবাই যদি একই কাম শুরু করে, তাইলে তো পুরা মহল্লায় বন্যার পানি না, অন্য কিছুর বন্যা বয়ে যাবে!",
+      "camera": {
+        "type": "wide_street",
+        "motion": "fast_zoom_out",
+        "fov": 42,
+        "startPos": [
+          0,
+          2.2,
+          6.8
+        ],
+        "endPos": [
+          0,
+          4.5,
+          14.0
+        ],
+        "lookAt": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "old_dhaka_alley",
+        "colors": [
+          "#7A5C43",
+          "#D98A6C",
+          "#263849"
+        ],
+        "props": [
+          "multi_windows_open",
+          "sludge_flood_wave",
+          "rickshaw"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_b",
+          "role": "pedestrian",
+          "anchor": "alley_center_to_rickshaw",
+          "animation": "shock_jump_climb",
+          "expression": "panic_scream"
+        }
+      ]
+    },
+    {
+      "id": "shot_2a",
+      "scene": 2,
+      "label": "Village Outhouse Overflow",
+      "timing": {
+        "startSec": 13.6,
+        "endSec": 20.9,
+        "startNorm": 0.1206,
+        "endNorm": 0.1853,
+        "srtIndices": [
+          5,
+          6
+        ],
+        "srtKeywords": [
+          "বাড়ির পেছনে",
+          "পায়খানা",
+          "উপচে"
+        ]
+      },
+      "voiceover": "তাই বুদ্ধি করে বাড়ির পেছনে বানালেন গর্তওয়ালা পায়খানা। কিন্তু কয়দিন পর সেই গর্তও ভরে উপচে পড়া শুরু করল!",
+      "camera": {
+        "type": "side_cutaway",
+        "motion": "pan_down_to_pit",
+        "fov": 38,
+        "startPos": [
+          0,
+          2.4,
+          9.5
+        ],
+        "endPos": [
+          0,
+          1.2,
+          9.5
+        ],
+        "lookAt": [
+          0,
+          0.8,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "village_backyard_cutaway",
+        "colors": [
+          "#C4A47C",
+          "#6B9954",
+          "#5C4332"
+        ],
+        "props": [
+          "bamboo_outhouse",
+          "banana_trees",
+          "underground_pit_overflow"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "villager",
+          "anchor": "outhouse_front",
+          "animation": "proud_pose_to_panic",
+          "expression": "proud_to_shocked"
+        }
+      ]
+    },
+    {
+      "id": "shot_2b",
+      "scene": 2,
+      "label": "Brick Sewerage Drain to River",
+      "timing": {
+        "startSec": 20.9,
+        "endSec": 28.3,
+        "startNorm": 0.1853,
+        "endNorm": 0.2509,
+        "srtIndices": [
+          7,
+          8
+        ],
+        "srtKeywords": [
+          "নালা কেটে",
+          "নদীতে",
+          "সুয়ারেজ"
+        ]
+      },
+      "voiceover": "বাধ্য হয়ে রাস্তার মাঝখান দিয়ে নালা কেটে সব ভাসিয়ে দিলেন সোজা নদীতে। উপরে ইট বিছিয়ে নাম দিলেন—‘সুয়ারেজ লাইন’!",
+      "camera": {
+        "type": "tracking_street",
+        "motion": "dolly_along_drain",
+        "fov": 38,
+        "startPos": [
+          -4.0,
+          3.0,
+          8.0
+        ],
+        "endPos": [
+          4.5,
+          3.0,
+          8.0
+        ],
+        "lookAt": [
+          1.0,
+          0.5,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "dhaka_brick_drain",
+        "colors": [
+          "#8C9298",
+          "#B55D4C",
+          "#4A6B69"
+        ],
+        "props": [
+          "street_trench",
+          "domino_brick_slabs",
+          "river_outfall"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "worker",
+          "anchor": "drain_sidewalk",
+          "animation": "wipe_sweat_gamcha",
+          "expression": "relieved_smile"
+        }
+      ]
+    },
+    {
+      "id": "shot_3a",
+      "scene": 3,
+      "label": "River Drinking Water Sickness",
+      "timing": {
+        "startSec": 28.3,
+        "endSec": 34.4,
+        "startNorm": 0.2509,
+        "endNorm": 0.305,
+        "srtIndices": [
+          9,
+          10
+        ],
+        "srtKeywords": [
+          "নদীর পানি",
+          "কলেরা",
+          "ডায়রিয়া"
+        ]
+      },
+      "voiceover": "কিন্তু সমস্যা হইলো, ওই নদীর পানিই তো শহরের মানুষ খায়! ব্যাস, শুরু হইলো কলেরা আর ডায়রিয়া।",
+      "camera": {
+        "type": "eye_level",
+        "motion": "dizzy_micro_shake",
+        "fov": 36,
+        "startPos": [
+          0,
+          1.6,
+          6.2
+        ],
+        "endPos": [
+          0,
+          1.6,
+          5.6
+        ],
+        "lookAt": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "polluted_riverbank",
+        "colors": [
+          "#4A6B69",
+          "#87B36D",
+          "#A8E6CF"
+        ],
+        "props": [
+          "stink_wave_ribbons",
+          "floating_germ_spheres",
+          "water_glass"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_b",
+          "role": "citizen",
+          "anchor": "river_ghat",
+          "animation": "drink_water_clutch_stomach",
+          "expression": "dizzy_green_sick"
+        }
+      ]
+    },
+    {
+      "id": "shot_3b",
+      "scene": 3,
+      "label": "Underground WASA Pipes & Lift Pumps",
+      "timing": {
+        "startSec": 34.4,
+        "endSec": 47.0,
+        "startNorm": 0.305,
+        "endNorm": 0.4167,
+        "srtIndices": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "srtKeywords": [
+          "ইঞ্জিনিয়াররা",
+          "পাইপ",
+          "লিফট"
+        ]
+      },
+      "voiceover": "তখন ইঞ্জিনিয়াররা নদীর পাশ দিয়ে বিশাল সব পাইপ বসাইল, যাতে ময়লা শহরের বাইরে যায়। পাইপ মাটির বেশি নিচে চলে গেলে বিশাল পাম্প দিয়ে সেটাকে আবার উপরে তোলা হয়—মানে ময়লারও এখন লিফট লাগে!",
+      "camera": {
+        "type": "subterranean_cutaway",
+        "motion": "vertical_dive_then_lift_pan",
+        "fov": 40,
+        "startPos": [
+          0,
+          4.0,
+          11.0
+        ],
+        "endPos": [
+          0,
+          -3.5,
+          11.0
+        ],
+        "lookAt": [
+          0,
+          -2.5,
+          0
+        ]
+      },
+      "lighting": {
+        "sunIntensity": 1.2,
+        "ambientColor": "#4B5563"
+      },
+      "environment": {
+        "setId": "underground_pumping_station",
+        "colors": [
+          "#5A626A",
+          "#3D444B",
+          "#E07A3F"
+        ],
+        "props": [
+          "sloped_sewer_tunnel",
+          "impeller_pump",
+          "vertical_lift_pipe",
+          "control_panel"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_engineer",
+          "role": "engineer",
+          "anchor": "pump_control_platform",
+          "animation": "press_big_green_button",
+          "expression": "confident_nod"
+        }
+      ]
+    },
+    {
+      "id": "shot_4a",
+      "scene": 4,
+      "label": "Treatment Plant Bar Screens",
+      "timing": {
+        "startSec": 47.0,
+        "endSec": 58.7,
+        "startNorm": 0.4167,
+        "endNorm": 0.5204,
+        "srtIndices": [
+          15,
+          16,
+          17
+        ],
+        "srtKeywords": [
+          "ট্রিটমেন্ট প্ল্যান্টে",
+          "লোহার জালি",
+          "পলিথিন"
+        ]
+      },
+      "voiceover": "কিন্তু নদীতে ফেলা মানে তো পাশের জেলার মানুষের কপালে শনি ডেকে আনা! তাই সব ময়লাকে পাঠানো হয় ট্রিটমেন্ট প্ল্যান্টে। প্রথমে লোহার জালি দিয়ে পলিথিন আর চিপসের প্যাকেট আটকানো হয়।",
+      "camera": {
+        "type": "isometric_high",
+        "motion": "smooth_orbit_pan",
+        "fov": 38,
+        "startPos": [
+          -5.0,
+          5.5,
+          8.5
+        ],
+        "endPos": [
+          2.0,
+          5.0,
+          8.5
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "treatment_plant_inlet",
+        "colors": [
+          "#B0B8C0",
+          "#7A785A",
+          "#F2C94C"
+        ],
+        "props": [
+          "steel_bar_screen",
+          "polythene_bags",
+          "chips_packets"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_engineer",
+          "role": "inspector",
+          "anchor": "inlet_catwalk",
+          "animation": "check_clipboard",
+          "expression": "focused"
+        }
+      ]
+    },
+    {
+      "id": "shot_4b",
+      "scene": 4,
+      "label": "Settling Tanks & Oxygen Bacteria Feast",
+      "timing": {
+        "startSec": 58.7,
+        "endSec": 68.5,
+        "startNorm": 0.5204,
+        "endNorm": 0.6073,
+        "srtIndices": [
+          18,
+          19
+        ],
+        "srtKeywords": [
+          "বিশাল ট্যাংকে",
+          "ভারী ময়লা",
+          "ব্যাকটেরিয়াকে"
+        ]
+      },
+      "voiceover": "এরপর বিশাল ট্যাংকে ভারী ময়লা নিচে পড়ে, আর তেল-চর্বি উপরে ভাসে। তারপর ট্যাংকে অক্সিজেন পাম্প করে কোটি কোটি ব্যাকটেরিয়াকে দাওয়াত দিয়ে খাওয়ানো হয়!",
+      "camera": {
+        "type": "glass_tank_cutaway",
+        "motion": "horizontal_slide_tank1_to_tank2",
+        "fov": 38,
+        "startPos": [
+          -3.5,
+          2.2,
+          8.5
+        ],
+        "endPos": [
+          3.5,
+          2.2,
+          8.5
+        ],
+        "lookAt": [
+          0,
+          2.0,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "treatment_plant_tanks",
+        "colors": [
+          "#6BCB77",
+          "#F2C94C",
+          "#5C4332"
+        ],
+        "props": [
+          "settling_tank",
+          "aeration_tank",
+          "oxygen_bubbles",
+          "instanced_bacteria_feast"
+        ]
+      },
+      "characters": []
+    },
+    {
+      "id": "shot_4c",
+      "scene": 4,
+      "label": "UV Disinfection & Clean River Outflow",
+      "timing": {
+        "startSec": 68.5,
+        "endSec": 73.4,
+        "startNorm": 0.6073,
+        "endNorm": 0.6507,
+        "srtIndices": [
+          20
+        ],
+        "srtKeywords": [
+          "ক্লোরিন",
+          "ইউভি লাইট",
+          "পরিষ্কার পানি"
+        ]
+      },
+      "voiceover": "শেষে ক্লোরিন বা ইউভি লাইট দিয়ে জীবাণু মেরে পরিষ্কার পানি নদীতে ছাড়া হয়।",
+      "camera": {
+        "type": "medium_outflow",
+        "motion": "dolly_forward",
+        "fov": 36,
+        "startPos": [
+          0,
+          2.4,
+          8.0
+        ],
+        "endPos": [
+          0,
+          1.9,
+          6.2
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "lighting": {
+        "sunIntensity": 1.3,
+        "ambientColor": "#9B5DE5"
+      },
+      "environment": {
+        "setId": "treatment_plant_outflow",
+        "colors": [
+          "#9B5DE5",
+          "#72DDF7",
+          "#6BCB77"
+        ],
+        "props": [
+          "uv_glow_tubes",
+          "clean_water_cascade",
+          "jumping_fish"
+        ]
+      },
+      "characters": []
+    },
+    {
+      "id": "shot_5a",
+      "scene": 5,
+      "label": "Anaerobic Digester & Methane Gas",
+      "timing": {
+        "startSec": 73.4,
+        "endSec": 84.0,
+        "startNorm": 0.6507,
+        "endNorm": 0.7447,
+        "srtIndices": [
+          21,
+          22,
+          23
+        ],
+        "srtKeywords": [
+          "ঘন কাদার",
+          "বদ্ধ ট্যাংকে",
+          "মিথেন গ্যাস"
+        ]
+      },
+      "voiceover": "কিন্তু নিচে জমে থাকা ওই ঘন কাদার কী হবে? ওটাকে একটা বদ্ধ ট্যাংকে ঢুকিয়ে দেওয়া হয়, যেখানে বাতাস ছাড়াই আরেক দল ব্যাকটেরিয়া ওটাকে পচিয়ে তৈরি করে মিথেন গ্যাস!",
+      "camera": {
+        "type": "dome_cutaway",
+        "motion": "tilt_up_with_bubbles",
+        "fov": 38,
+        "startPos": [
+          0,
+          1.5,
+          9.0
+        ],
+        "endPos": [
+          0,
+          3.2,
+          8.5
+        ],
+        "lookAt": [
+          0,
+          2.5,
+          0
+        ]
+      },
+      "lighting": {
+        "sunIntensity": 1.2,
+        "ambientColor": "#3A5A6B"
+      },
+      "environment": {
+        "setId": "biogas_digester_dome",
+        "colors": [
+          "#3A5A6B",
+          "#A8E6CF",
+          "#5C4332"
+        ],
+        "props": [
+          "sealed_digester_dome",
+          "methane_gas_bubbles",
+          "anaerobic_bacteria_goggles"
+        ]
+      },
+      "characters": []
+    },
+    {
+      "id": "shot_5b",
+      "scene": 5,
+      "label": "Generator to Phone Charging Loop",
+      "timing": {
+        "startSec": 84.0,
+        "endSec": 90.8,
+        "startNorm": 0.7447,
+        "endNorm": 0.805,
+        "srtIndices": [
+          24,
+          25
+        ],
+        "srtKeywords": [
+          "জেনারেটর",
+          "কারেন্ট",
+          "ফোনের চার্জ"
+        ]
+      },
+      "voiceover": "এই গ্যাস দিয়ে জেনারেটর চালিয়ে বানানো হয় কারেন্ট—যেই কারেন্টে হয়তো এখন আপনার ফোনের চার্জ চলতেছে!",
+      "camera": {
+        "type": "whip_pan_to_interior",
+        "motion": "follow_power_wire_to_bedroom",
+        "fov": 38,
+        "startPos": [
+          -6.0,
+          2.5,
+          7.0
+        ],
+        "endPos": [
+          4.0,
+          2.0,
+          6.0
+        ],
+        "lookAt": [
+          4.0,
+          1.6,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "generator_to_bedroom",
+        "colors": [
+          "#F2C94C",
+          "#CBE6DF",
+          "#2E6F73"
+        ],
+        "props": [
+          "biogas_generator",
+          "power_lines",
+          "spinning_ceiling_fan",
+          "charging_phone"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "phone_user",
+          "anchor": "bedroom_bed",
+          "animation": "lounge_scroll_phone",
+          "expression": "relaxed_smile"
+        }
+      ]
+    },
+    {
+      "id": "shot_6a",
+      "scene": 6,
+      "label": "Fertilizer Cake & Growing Wheat",
+      "timing": {
+        "startSec": 90.8,
+        "endSec": 100.8,
+        "startNorm": 0.805,
+        "endNorm": 0.8936,
+        "srtIndices": [
+          26,
+          27,
+          28
+        ],
+        "srtKeywords": [
+          "কেকের মতো",
+          "ফসলের ক্ষেতে",
+          "গম"
+        ]
+      },
+      "voiceover": "এরপরও যা অবশিষ্ট থাকে, সেটাকে শুকিয়ে কেকের মতো বানিয়ে ছড়িয়ে দেওয়া হয় ফসলের ক্ষেতে। কারণ এতে আছে গাছের জন্য সেরা সার! সেই সারে বড় হয় গম...",
+      "camera": {
+        "type": "crane_wide",
+        "motion": "rise_over_wheat_field",
+        "fov": 40,
+        "startPos": [
+          0,
+          1.8,
+          8.5
+        ],
+        "endPos": [
+          0,
+          4.2,
+          10.5
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "bangladeshi_wheat_field",
+        "colors": [
+          "#87B36D",
+          "#F2C94C",
+          "#7A5C43"
+        ],
+        "props": [
+          "dry_fertilizer_cakes",
+          "growing_wheat_stalks",
+          "sunlit_sky"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "field_foreground",
+          "animation": "toss_fertilizer_cakes",
+          "expression": "happy_smile"
+        }
+      ]
+    },
+    {
+      "id": "shot_6b",
+      "scene": 6,
+      "label": "Hot Paratha Breakfast Match-Cut",
+      "timing": {
+        "startSec": 100.8,
+        "endSec": 105.5,
+        "startNorm": 0.8936,
+        "endNorm": 0.9353,
+        "srtIndices": [
+          28,
+          29
+        ],
+        "srtKeywords": [
+          "আটা",
+          "গরম পরোটা",
+          "খাবেন"
+        ]
+      },
+      "voiceover": "...সেই গমের আটা দিয়ে তৈরি হয় আপনার সকালের গরম পরোটা! আপনি মজা করে পরোটা খাবেন...",
+      "camera": {
+        "type": "close_up",
+        "motion": "gentle_dolly_in",
+        "fov": 35,
+        "startPos": [
+          0,
+          1.9,
+          4.8
+        ],
+        "endPos": [
+          0,
+          1.8,
+          4.0
+        ],
+        "lookAt": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "dining_table",
+        "colors": [
+          "#E5C494",
+          "#EFE6D5",
+          "#E07A3F"
+        ],
+        "props": [
+          "steaming_paratha_plate",
+          "tea_cup",
+          "wooden_table"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "eater",
+          "anchor": "dining_chair",
+          "animation": "eat_paratha_joyfully",
+          "expression": "starry_eyes_yum"
+        }
+      ]
+    },
+    {
+      "id": "shot_6c",
+      "scene": 6,
+      "label": "Stomach Rumble & Bathroom Loop",
+      "timing": {
+        "startSec": 105.5,
+        "endSec": 112.8,
+        "startNorm": 0.9353,
+        "endNorm": 1.0,
+        "srtIndices": [
+          29,
+          30
+        ],
+        "srtKeywords": [
+          "পেট গুড়গুড়",
+          "বাথরুমেই দৌড়াবেন",
+          "প্লেটেই ফেরত"
+        ]
+      },
+      "voiceover": "...আর পেট গুড়গুড় করলে আবার সেই বাথরুমেই দৌড়াবেন! মানে ফ্লাশ করার পর সবকিছু ঘুরেফিরে আপনার প্লেটেই ফেরত আসে!",
+      "camera": {
+        "type": "medium_to_wide",
+        "motion": "fast_zoom_out_loop_reset",
+        "fov": 40,
+        "startPos": [
+          0,
+          1.8,
+          4.5
+        ],
+        "endPos": [
+          0,
+          2.6,
+          10.5
+        ],
+        "lookAt": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "hallway_to_bathroom",
+        "colors": [
+          "#CBE6DF",
+          "#263849",
+          "#E07A3F"
+        ],
+        "props": [
+          "stomach_rumble_rings",
+          "bathroom_door_toilet_icon"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_a",
+          "role": "runner",
+          "anchor": "dining_to_bathroom_door",
+          "animation": "clutch_belly_sprint_door_slam",
+          "expression": "urgent_shock"
+        }
+      ]
+    }
+  ]
+}

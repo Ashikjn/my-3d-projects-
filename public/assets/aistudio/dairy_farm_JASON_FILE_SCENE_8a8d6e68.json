@@ -1,0 +1,909 @@
+{
+  "project": "dairy_farm_2_to_15_cows_3d_flat_vector",
+  "version": "1.0.0",
+  "syncMode": "exact_srt_timestamps",
+  "audioTrack": {
+    "durationSec": 86.4,
+    "voiceoverGain": 1.0,
+    "bgmGain": 0.065,
+    "bgmVolumeDb": -23.7,
+    "sfxMaxGain": 0.45,
+    "duckingEnabled": true
+  },
+  "renderDefaults": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fovDefault": 42,
+    "safeFrameMargin": 0.12,
+    "fps": 30,
+    "toneMapping": "NoToneMapping",
+    "colorSpace": "SRGBColorSpace"
+  },
+  "shots": [
+    {
+      "id": "shot_1a",
+      "scene": 1,
+      "label": "Humble Courtyard & 2-to-15 Farm Vision",
+      "timing": {
+        "startSec": 0.0,
+        "endSec": 8.9,
+        "durationSec": 8.9,
+        "startNorm": 0.0,
+        "endNorm": 0.103,
+        "srtIndices": [
+          1,
+          2,
+          3
+        ],
+        "srtKeywords": [
+          "দুইটা গাভী",
+          "বড় খামার",
+          "সঠিক হিসাব"
+        ]
+      },
+      "voiceover": "উঠানে বাঁধা মাত্র দুইটা গাভী থেকে কীভাবে ১০-১৫টা গরুর বড় খামার বানিয়ে লাখপতি হওয়া যায়? রহস্যটা শুধু খাটুনি না, সঠিক হিসাব।",
+      "camera": {
+        "type": "wide_establishing",
+        "motion": "fast_dolly_push_in",
+        "fov": 42,
+        "startPos": [
+          0,
+          2.4,
+          14.0
+        ],
+        "endPos": [
+          0,
+          2.2,
+          11.2
+        ],
+        "lookAt": [
+          0,
+          1.3,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "village_courtyard",
+        "colors": [
+          "#C4A47C",
+          "#6B9954",
+          "#8FA3AD"
+        ],
+        "props": [
+          "mud_courtyard",
+          "bamboo_fence",
+          "banana_trees",
+          "deshi_cow_1",
+          "deshi_cow_2",
+          "profit_calculator_badge"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "courtyard_center",
+          "animation": "explain_gesture",
+          "expression": "confident_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "cow_moo_gentle.mp3",
+          "atSec": 0.4,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_1b",
+      "scene": 1,
+      "label": "Breed Upgrade: Holstein Friesian & Jersey Cross",
+      "timing": {
+        "startSec": 9.1,
+        "endSec": 15.4,
+        "durationSec": 6.3,
+        "startNorm": 0.1053,
+        "endNorm": 0.1782,
+        "srtIndices": [
+          4,
+          5
+        ],
+        "srtKeywords": [
+          "হলস্টেইন ফ্রিজিয়ান",
+          "জার্সি ক্রস",
+          "১৫ থেকে ২০ লিটার"
+        ]
+      },
+      "voiceover": "শুরুতেই দেশি গরুর বদলে নিন হলস্টেইন ফ্রিজিয়ান বা জার্সি ক্রস গাভী, যারা দিনে ১৫ থেকে ২০ লিটার দুধ দেয়।",
+      "camera": {
+        "type": "medium_wide_orbit",
+        "motion": "snappy_arc_orbit_right",
+        "fov": 40,
+        "startPos": [
+          -2.2,
+          2.1,
+          11.8
+        ],
+        "endPos": [
+          2.2,
+          2.1,
+          11.2
+        ],
+        "lookAt": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "village_courtyard",
+        "colors": [
+          "#87B36D",
+          "#E07A3F",
+          "#72DDF7"
+        ],
+        "props": [
+          "holstein_friesian_cow",
+          "jersey_cross_cow",
+          "silver_milk_buckets",
+          "floating_20L_milk_badge"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "between_cows",
+          "animation": "proud_point_cows",
+          "expression": "happy_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "milk_pour_bucket.mp3",
+          "atSec": 13.0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "shot_2a",
+      "scene": 2,
+      "label": "Heat Stress vs Open-Air High Tin Roof Shed",
+      "timing": {
+        "startSec": 15.6,
+        "endSec": 24.6,
+        "durationSec": 9.0,
+        "startNorm": 0.1806,
+        "endNorm": 0.2847,
+        "srtIndices": [
+          6,
+          7,
+          8
+        ],
+        "srtKeywords": [
+          "গরম",
+          "দুধ কমে যায়",
+          "উঁচু টিনের চালের"
+        ]
+      },
+      "voiceover": "কিন্তু বিদেশি সংকর গাভী গরম একদম সহ্য করতে পারে না। কষ্ট পেলেই দুধ কমে যায়। তাই বাঁশের মাচা বাদ দিয়ে বানান উঁচু টিনের চালের খোলামেলা গোয়ালঘর।",
+      "camera": {
+        "type": "isometric_cutaway",
+        "motion": "whip_pan_to_crane_tilt",
+        "fov": 42,
+        "startPos": [
+          -4.5,
+          2.5,
+          13.5
+        ],
+        "endPos": [
+          0,
+          3.6,
+          12.8
+        ],
+        "lookAt": [
+          0,
+          1.8,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "modern_cow_shed",
+        "colors": [
+          "#8FA3AD",
+          "#D98A6C",
+          "#E07A3F"
+        ],
+        "props": [
+          "high_tin_roof_shed",
+          "waist_high_brick_wall",
+          "rising_heat_arrows",
+          "spinning_ceiling_fans",
+          "holstein_friesian_cow",
+          "jersey_cross_cow"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "shed_entrance",
+          "animation": "inspect_shed_nod",
+          "expression": "relieved_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "breeze_fan_whir.mp3",
+          "atSec": 21.0,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "shot_2b",
+      "scene": 2,
+      "label": "Non-Slip Cement Floor & Dual Feed-Water Chari",
+      "timing": {
+        "startSec": 24.8,
+        "endSec": 32.9,
+        "durationSec": 8.1,
+        "startNorm": 0.287,
+        "endNorm": 0.3808,
+        "srtIndices": [
+          9,
+          10,
+          11
+        ],
+        "srtKeywords": [
+          "খসখসে সিমেন্টের",
+          "সিমেন্টের চারি",
+          "পরিষ্কার পানি"
+        ]
+      },
+      "voiceover": "মেঝে হবে খসখসে সিমেন্টের, যাতে পা না পিছলায়। আর সামনে থাকবে সিমেন্টের চারি। এক পাশে খাবার, অন্য পাশে ২৪ ঘণ্টা পরিষ্কার পানি।",
+      "camera": {
+        "type": "wide_interior_cutaway",
+        "motion": "fast_horizontal_track",
+        "fov": 40,
+        "startPos": [
+          -3.2,
+          2.2,
+          11.8
+        ],
+        "endPos": [
+          3.2,
+          2.0,
+          11.5
+        ],
+        "lookAt": [
+          0,
+          1.1,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "modern_cow_shed",
+        "colors": [
+          "#B0B8C0",
+          "#72DDF7",
+          "#6B9954"
+        ],
+        "props": [
+          "sloped_cement_floor",
+          "rear_drainage_gutter",
+          "dual_cement_chari",
+          "chopped_green_fodder",
+          "clean_water_trough",
+          "holstein_friesian_cow",
+          "jersey_cross_cow"
+        ]
+      },
+      "characters": [],
+      "sfx": [
+        {
+          "cue": "clean_water_splash.mp3",
+          "atSec": 30.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_3a",
+      "scene": 3,
+      "label": "Napier & Pakchong Green Fodder Field",
+      "timing": {
+        "startSec": 33.3,
+        "endSec": 38.9,
+        "durationSec": 5.6,
+        "startNorm": 0.3854,
+        "endNorm": 0.4502,
+        "srtIndices": [
+          12,
+          13
+        ],
+        "srtKeywords": [
+          "শুকনো খড়",
+          "নেপিয়ার ও পাকচং ঘাস"
+        ]
+      },
+      "voiceover": "শুধু শুকনো খড় খাওয়ালে দুধের বালতি ভরবে না। দুধ বাড়াতে জমিতে লাগান নেপিয়ার ও পাকচং ঘাস।",
+      "camera": {
+        "type": "low_angle_tracking",
+        "motion": "fast_glide_past_crops",
+        "fov": 42,
+        "startPos": [
+          -4.0,
+          1.8,
+          12.0
+        ],
+        "endPos": [
+          3.5,
+          2.2,
+          11.5
+        ],
+        "lookAt": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "fodder_farm_station",
+        "colors": [
+          "#6B9954",
+          "#87B36D",
+          "#F2C94C"
+        ],
+        "props": [
+          "instanced_napier_grass",
+          "pakchong_grass_rows",
+          "chaff_cutter_machine",
+          "woven_fodder_basket"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "chaff_cutter_side",
+          "animation": "feed_chaff_cutter",
+          "expression": "focused"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "grass_chop_rustle.mp3",
+          "atSec": 36.5,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_3b",
+      "scene": 3,
+      "label": "Concentrate Feed Mix & Winter Silage Drums",
+      "timing": {
+        "startSec": 39.1,
+        "endSec": 46.9,
+        "durationSec": 7.8,
+        "startNorm": 0.4525,
+        "endNorm": 0.5428,
+        "srtIndices": [
+          14,
+          15,
+          16
+        ],
+        "srtKeywords": [
+          "দানাদার মিক্স",
+          "গমের ভুষি",
+          "পুষ্টিকর সাইলেজ"
+        ]
+      },
+      "voiceover": "সাথে দিন পারফেক্ট দানাদার মিক্স— গমের ভুষি, সরিষার খইল, ভুট্টা ভাঙা আর চিটাগুড়। আর শীতের জন্য ড্রামে ভরে বানিয়ে রাখুন পুষ্টিকর সাইলেজ।",
+      "camera": {
+        "type": "high_isometric_wide",
+        "motion": "dolly_zoom_and_pan_to_drums",
+        "fov": 40,
+        "startPos": [
+          -2.5,
+          3.8,
+          12.2
+        ],
+        "endPos": [
+          2.8,
+          3.4,
+          12.0
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "fodder_farm_station",
+        "colors": [
+          "#E5C494",
+          "#F2C94C",
+          "#263849"
+        ],
+        "props": [
+          "wheat_bran_sack",
+          "mustard_oil_cake_sack",
+          "crushed_maize_sack",
+          "molasses_jug",
+          "metal_mixing_tub",
+          "blue_silage_drums_cutaway"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "silage_drum_station",
+          "animation": "seal_silage_drum",
+          "expression": "satisfied_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "drum_lid_clamp.mp3",
+          "atSec": 44.5,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "shot_4a",
+      "scene": 4,
+      "label": "6-Month FMD & LSD Vaccines + Deworming & Premix",
+      "timing": {
+        "startSec": 47.2,
+        "endSec": 58.3,
+        "durationSec": 11.1,
+        "startNorm": 0.5463,
+        "endNorm": 0.6748,
+        "srtIndices": [
+          17,
+          18,
+          19,
+          20
+        ],
+        "srtKeywords": [
+          "খুরা রোগ",
+          "লাম্পি স্কিনের টিকা",
+          "কৃমির ওষুধ",
+          "ভিটামিন ও মিনারেল"
+        ]
+      },
+      "voiceover": "খামার বড় করতে হলে একটা গরুও হারানো যাবে না। তাই প্রতি ছয় মাস পরপর দিন খুরা রোগ আর লাম্পি স্কিনের টিকা। প্রতি তিন মাসে কৃমির ওষুধ। আর দুধের মান ঠিক রাখতে খাবারে মেশান ভিটামিন ও মিনারেল প্রিমিক্স।",
+      "camera": {
+        "type": "medium_wide_group",
+        "motion": "smooth_push_in_with_shield_pop",
+        "fov": 40,
+        "startPos": [
+          0,
+          2.3,
+          12.8
+        ],
+        "endPos": [
+          0,
+          2.1,
+          11.0
+        ],
+        "lookAt": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "vet_care_zone",
+        "colors": [
+          "#6BCB77",
+          "#72DDF7",
+          "#E07A3F"
+        ],
+        "props": [
+          "vaccine_ice_box",
+          "fmd_lsd_vials",
+          "syringe",
+          "deworming_bolus_pack",
+          "dcp_mineral_jar",
+          "green_health_shield_dome",
+          "holstein_friesian_cow",
+          "jersey_cross_cow"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_vet",
+          "role": "veterinarian",
+          "anchor": "cow_side_left",
+          "animation": "administer_vaccine_check",
+          "expression": "professional_smile"
+        },
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "cow_side_right",
+          "animation": "hold_cow_calmly",
+          "expression": "attentive"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "medical_shield_chime.mp3",
+          "atSec": 51.0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_4b",
+      "scene": 4,
+      "label": "Immediate Isolation Pen for Sick Cow",
+      "timing": {
+        "startSec": 58.6,
+        "endSec": 61.0,
+        "durationSec": 2.4,
+        "startNorm": 0.6782,
+        "endNorm": 0.706,
+        "srtIndices": [
+          21
+        ],
+        "srtKeywords": [
+          "অসুস্থ গরু",
+          "আলাদা করুন"
+        ]
+      },
+      "voiceover": "অসুস্থ গরু দেখলেই সাথে সাথে আলাদা করুন।",
+      "camera": {
+        "type": "wide_split_view",
+        "motion": "quick_whip_pan_right",
+        "fov": 42,
+        "startPos": [
+          -2.0,
+          2.5,
+          13.0
+        ],
+        "endPos": [
+          2.5,
+          2.5,
+          13.0
+        ],
+        "lookAt": [
+          1.0,
+          1.3,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "vet_care_zone",
+        "colors": [
+          "#D98A6C",
+          "#C4A47C",
+          "#6BCB77"
+        ],
+        "props": [
+          "quarantine_isolation_pen",
+          "recovering_cow",
+          "main_shed_distant",
+          "white_mosquito_net"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_vet",
+          "role": "veterinarian",
+          "anchor": "quarantine_gate",
+          "animation": "point_quarantine_pen",
+          "expression": "serious_nod"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "wooden_gate_latch.mp3",
+          "atSec": 59.0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_5a",
+      "scene": 5,
+      "label": "Artificial Insemination & Newborn Calves on Colostrum",
+      "timing": {
+        "startSec": 61.3,
+        "endSec": 68.8,
+        "durationSec": 7.5,
+        "startNorm": 0.7095,
+        "endNorm": 0.7963,
+        "srtIndices": [
+          22,
+          23,
+          24
+        ],
+        "srtKeywords": [
+          "বংশবৃদ্ধি",
+          "কৃত্রিম প্রজনন",
+          "শালদুধ"
+        ]
+      },
+      "voiceover": "এবার আসল জাদু— বংশবৃদ্ধি। গাভী গরম হলেই ডাকুন কৃত্রিম প্রজনন কর্মীকে। নয় মাস পর নতুন বাছুর এলে এক ঘণ্টার মধ্যে খাওয়ান শালদুধ।",
+      "camera": {
+        "type": "medium_wide",
+        "motion": "fast_dolly_in_to_calves",
+        "fov": 40,
+        "startPos": [
+          0,
+          2.3,
+          12.8
+        ],
+        "endPos": [
+          0,
+          1.9,
+          10.6
+        ],
+        "lookAt": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "breeding_and_biogas",
+        "colors": [
+          "#F2C94C",
+          "#87B36D",
+          "#E07A3F"
+        ],
+        "props": [
+          "ai_cryo_flask",
+          "flip_calendar_9_months",
+          "holstein_calf",
+          "jersey_calf",
+          "golden_colostrum_bucket"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_vet",
+          "role": "ai_technician",
+          "anchor": "breeding_station",
+          "animation": "ai_kit_ready",
+          "expression": "smile"
+        },
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "calf_feeding_spot",
+          "animation": "feed_calf_colostrum",
+          "expression": "joyful_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "calf_cute_moo.mp3",
+          "atSec": 66.5,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "shot_5b",
+      "scene": 5,
+      "label": "Bull Calf to Qurbani Haat & Heifer to Milking Cow",
+      "timing": {
+        "startSec": 69.0,
+        "endSec": 74.1,
+        "durationSec": 5.1,
+        "startNorm": 0.7986,
+        "endNorm": 0.8576,
+        "srtIndices": [
+          25,
+          26
+        ],
+        "srtKeywords": [
+          "কোরবানির হাটে",
+          "বকনা বাছুর",
+          "নতুন দুধের গাভী"
+        ]
+      },
+      "voiceover": "এঁড়ে বাছুর বড় করে বিক্রি করুন কোরবানির হাটে। আর বকনা বাছুরগুলোকে বড় করে বানান নতুন দুধের গাভী।",
+      "camera": {
+        "type": "wide_comparative",
+        "motion": "pan_left_to_right_growth",
+        "fov": 42,
+        "startPos": [
+          -3.0,
+          2.4,
+          13.5
+        ],
+        "endPos": [
+          3.0,
+          2.4,
+          13.5
+        ],
+        "lookAt": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "breeding_and_biogas",
+        "colors": [
+          "#E07A3F",
+          "#F2C94C",
+          "#6B9954"
+        ],
+        "props": [
+          "muscular_qurbani_bull_garland",
+          "eid_haat_banner",
+          "grown_heifer_milking_cow",
+          "full_milk_cans"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farmer",
+          "anchor": "center_divider",
+          "animation": "celebrate_both_hands",
+          "expression": "excited_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "coins_cash_register.mp3",
+          "atSec": 70.0,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "shot_5c",
+      "scene": 5,
+      "label": "Closed-Loop Biogas Plant & Organic Slurry Fertilizer",
+      "timing": {
+        "startSec": 74.3,
+        "endSec": 78.0,
+        "durationSec": 3.7,
+        "startNorm": 0.86,
+        "endNorm": 0.9028,
+        "srtIndices": [
+          27
+        ],
+        "srtKeywords": [
+          "বায়োগ্যাস",
+          "জৈব সার",
+          "খরচ নামিয়ে আনুন শূন্যে"
+        ]
+      },
+      "voiceover": "সাথে গোবর থেকে বায়োগ্যাস ও জৈব সার বানিয়ে খরচ নামিয়ে আনুন শূন্যে।",
+      "camera": {
+        "type": "vertical_subterranean_cutaway",
+        "motion": "crane_dive_underground_cutaway",
+        "fov": 42,
+        "startPos": [
+          0,
+          3.2,
+          13.2
+        ],
+        "endPos": [
+          0,
+          -0.8,
+          13.2
+        ],
+        "lookAt": [
+          0,
+          0.2,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "breeding_and_biogas",
+        "colors": [
+          "#3A5A6B",
+          "#A8E6CF",
+          "#6B9954"
+        ],
+        "props": [
+          "dung_mixing_pit",
+          "underground_biogas_dome",
+          "methane_bubbles",
+          "kitchen_stove_blue_flame",
+          "slurry_channel_to_grass"
+        ]
+      },
+      "characters": [],
+      "sfx": [
+        {
+          "cue": "gas_stove_flame_whoosh.mp3",
+          "atSec": 75.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "shot_6",
+      "scene": 6,
+      "label": "3 Years Later: 15-Cow Commercial Farm & Prosperity",
+      "timing": {
+        "startSec": 78.3,
+        "endSec": 86.4,
+        "durationSec": 8.1,
+        "startNorm": 0.9062,
+        "endNorm": 1.0,
+        "srtIndices": [
+          28,
+          29,
+          30
+        ],
+        "srtKeywords": [
+          "তিন বছরে",
+          "১৫টা গরুর বিশাল খামার",
+          "বদলে যাবে আপনার পুরো জীবন"
+        ]
+      },
+      "voiceover": "সকাল-বিকাল নগদ দুধ বিক্রির টাকা জমিয়ে এভাবেই তিন বছরে দুইটা গাভী হয়ে যাবে ১৫টা গরুর বিশাল খামার, আর বদলে যাবে আপনার পুরো জীবন।",
+      "camera": {
+        "type": "sweeping_drone_pullback",
+        "motion": "epic_crane_rise_and_pullback",
+        "fov": 42,
+        "startPos": [
+          0,
+          2.2,
+          11.5
+        ],
+        "endPos": [
+          0,
+          5.8,
+          17.5
+        ],
+        "lookAt": [
+          0,
+          2.0,
+          0
+        ]
+      },
+      "environment": {
+        "setId": "commercial_15_cow_farm",
+        "colors": [
+          "#6B9954",
+          "#D98A6C",
+          "#72DDF7"
+        ],
+        "props": [
+          "expanded_15_cow_barn",
+          "instanced_15_cows_and_calves",
+          "aluminum_milk_cans_row",
+          "milk_delivery_mini_van",
+          "new_paka_brick_house",
+          "rooftop_solar_panels"
+        ]
+      },
+      "characters": [
+        {
+          "slot": "char_farmer",
+          "role": "farm_owner",
+          "anchor": "farm_foreground_center",
+          "animation": "proud_arms_crossed_wave",
+          "expression": "triumphant_smile"
+        }
+      ],
+      "sfx": [
+        {
+          "cue": "uplifting_finale_swell.mp3",
+          "atSec": 81.5,
+          "volume": 0.5
+        }
+      ]
+    }
+  ]
+}
